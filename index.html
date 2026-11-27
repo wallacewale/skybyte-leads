@@ -1,46 +1,142 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Skybyte Networks — Business Technology Setup</title>
-<style>
-:root{--navy:#0b1220;--blue:#1d8cf8;--cyan:#66d9ef;--white:#fff;--muted:#b6c2d3;--line:#24324a}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--navy);color:var(--white);line-height:1.55}.wrap{max-width:900px;margin:auto;padding:28px 20px}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}.hero{padding:58px 0 36px}.hero h1{font-size:clamp(2.2rem,6vw,4.8rem);line-height:1.02;margin:12px 0 18px}.hero p{font-size:1.18rem;color:var(--muted);max-width:680px}.button{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;padding:13px 18px;border-radius:8px;margin-top:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:28px 0}.card{border:1px solid var(--line);border-radius:12px;padding:20px;background:#111c30}.card h3{margin-top:0}.card p{color:var(--muted)}.section{padding:34px 0;border-top:1px solid var(--line)}.small{font-size:.92rem;color:var(--muted)}form{display:grid;gap:12px;max-width:620px}input,select,textarea{width:100%;border:1px solid var(--line);background:#111c30;color:#fff;padding:13px;border-radius:7px;font:inherit}textarea{min-height:110px}button{border:0;cursor:pointer;font:inherit}.notice{border-left:3px solid var(--cyan);padding:10px 14px;background:#111c30;color:var(--muted)}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skybyte Networks — Business Technology Setup</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #1a1a1a; background: #fafafa; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+        header { text-align: center; margin-bottom: 40px; }
+        h1 { font-size: 2.5rem; font-weight: 700; color: #1a1a1a; margin-bottom: 12px; }
+        .tagline { font-size: 1.125rem; color: #666; max-width: 600px; margin: 0 auto; }
+        .card { background: white; border-radius: 12px; padding: 32px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+        .card h2 { font-size: 1.5rem; margin-bottom: 24px; color: #1a1a1a; }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; font-weight: 500; margin-bottom: 6px; color: #333; }
+        input, select, textarea { width: 100%; padding: 12px 16px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; transition: border-color 0.2s; }
+        input:focus, select:focus, textarea:focus { outline: none; border-color: #0066cc; box-shadow: 0 0 0 3px rgba(0,102,204,0.1); }
+        textarea { min-height: 120px; resize: vertical; }
+        .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        button { width: 100%; padding: 14px; background: #0066cc; color: white; border: none; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; transition: background 0.2s; }
+        button:hover { background: #0052a3; }
+        button:disabled { background: #99bfff; cursor: not-allowed; }
+        .status { padding: 12px; border-radius: 8px; margin-top: 16px; display: none; }
+        .status.success { background: #e8f5e9; color: #2e7d32; display: block; }
+        .status.error { background: #fdeaea; color: #c62828; display: block; }
+        footer { text-align: center; margin-top: 40px; color: #999; font-size: 0.875rem; }
+        @media (max-width: 600px) { .row { grid-template-columns: 1fr; } }
+    </style>
 </head>
 <body>
-<div class="wrap">
-<section class="hero">
-<div class="eyebrow">Skybyte Networks</div>
-<h1>Technology that works when your business needs it.</h1>
-<p>We help homes and small businesses solve weak Wi‑Fi, unreliable networks, CCTV, POS, and online-store problems with practical systems—not guesswork and unnecessary upgrades.</p>
-<a class="button" href="#assessment">Request an assessment</a>
-</section>
-<section class="section">
-<h2>What we can help with</h2>
-<div class="grid">
-<div class="card"><h3>Wi‑Fi & networking</h3><p>Coverage checks, router setup, access points, business networks, and reliable connectivity.</p></div>
-<div class="card"><h3>CCTV & security</h3><p>Site assessment, installation, remote viewing, maintenance, and practical security planning.</p></div>
-<div class="card"><h3>POS & inventory</h3><p>Retail and service-business systems that make sales, stock, and reporting easier to manage.</p></div>
-<div class="card"><h3>Web & e-commerce</h3><p>Storefronts, catalogues, ordering flows, and digital systems built around your actual workflow.</p></div>
-</div>
-</section>
-<section class="section" id="assessment">
-<h2>Tell us what is not working</h2>
-<p class="small">Share the problem and location. We will review the request and recommend the right next step.</p>
-<form action="mailto:skybytenetworks@gmail.com" method="post" enctype="text/plain">
-<input name="name" placeholder="Your name" required>
-<input name="business" placeholder="Business name">
-<input name="contact" placeholder="Phone or email" required>
-<input name="location" placeholder="Location" required>
-<select name="need"><option value="">What do you need help with?</option><option>Wi‑Fi or networking</option><option>CCTV or security</option><option>POS or inventory</option><option>Website or e-commerce</option><option>Monthly technology support</option></select>
-<textarea name="problem" placeholder="Describe the problem or project"></textarea>
-<button class="button" type="submit">Request assessment</button>
-</form>
-<p class="notice small">Before publishing this page, replace the email address with the confirmed Skybyte sales contact and connect the form to the lead tracker.</p>
-</section>
-<section class="section small"><strong>Skybyte Networks</strong> — practical technology for homes and small businesses.</section>
-</div>
+    <div class="container">
+        <header>
+            <h1>Skybyte Networks</h1>
+            <p class="tagline">Business Technology Setup — CCTV • Wi-Fi • Networking • Websites & Digital Services</p>
+        </header>
+        <div class="card">
+            <h2>Get in Touch</h2>
+            <form id="leadForm" action="https://formspree.io/f/skybytenetworks" method="POST">
+                <div class="row">
+                    <div class="form-group">
+                        <label for="company">Company / Organization</label>
+                        <input type="text" id="company" name="company" placeholder="Your company name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact">Contact Name</label>
+                        <input type="text" id="contact" name="contact" placeholder="Your name" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="phone_email">Phone / Email</label>
+                    <input type="text" id="phone_email" name="phone_email" placeholder="Phone number or email address" required>
+                </div>
+                <div class="row">
+                    <div class="form-group">
+                        <label for="location">Location</label>
+                        <input type="text" id="location" name="location" placeholder="City, Country">
+                    </div>
+                    <div class="form-group">
+                        <label for="brand">Service Interest</label>
+                        <select id="brand" name="brand">
+                            <option value="">Select a service</option>
+                            <option value="CCTV">CCTV Installation</option>
+                            <option value="Wi-Fi">Wi-Fi Setup</option>
+                            <option value="Networking">Networking</option>
+                            <option value="Websites">Websites & Digital Services</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="need">What do you need?</label>
+                    <textarea id="need" name="need" placeholder="Describe your requirements..."></textarea>
+                </div>
+                <div class="row">
+                    <div class="form-group">
+                        <label for="urgency">Urgency</label>
+                        <select id="urgency" name="urgency">
+                            <option value="">Select urgency</option>
+                            <option value="Low">Low - Planning phase</option>
+                            <option value="Medium">Medium - Within a month</option>
+                            <option value="High">High - ASAP</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Budget Range</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select budget</option>
+                            <option value="Under $500">Under $500</option>
+                            <option value="$500 - $2,000">$500 - $2,000</option>
+                            <option value="$2,000 - $5,000">$2,000 - $5,000</option>
+                            <option value="$5,000 - $10,000">$5,000 - $10,000</option>
+                            <option value="Over $10,000">Over $10,000</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Additional Notes</label>
+                    <textarea id="notes" name="notes" placeholder="Any other details..."></textarea>
+                </div>
+                <button type="submit" id="submitBtn">Submit Request</button>
+                <div id="status" class="status"></div>
+            </form>
+        </div>
+        <footer>
+            <p>Nairobi, Kenya • <a href="https://skybytenetworks.co.ke" style="color: #0066cc;">skybytenetworks.co.ke</a> • <a href="mailto:skybytenetworks@gmail.com" style="color: #0066cc;">skybytenetworks@gmail.com</a></p>
+        </footer>
+    </div>
+    <script>
+        document.getElementById('leadForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const btn = document.getElementById('submitBtn');
+            const status = document.getElementById('status');
+            btn.disabled = true;
+            btn.textContent = 'Submitting...';
+            status.className = 'status';
+            status.textContent = '';
+            try {
+                const formData = new FormData(this);
+                const response = await fetch(this.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: { 'Accept': 'application/json' }
+                });
+                if (response.ok) {
+                    status.className = 'status success';
+                    status.textContent = 'Thanks! We\'ll contact you soon.';
+                    this.reset();
+                } else {
+                    throw new Error('Submission failed');
+                }
+            } catch (err) {
+                status.className = 'status error';
+                status.textContent = 'Something went wrong. Please email us directly at skybytenetworks@gmail.com';
+            }
+            btn.disabled = false;
+            btn.textContent = 'Submit Request';
+        });
+    </script>
 </body>
 </html>
